@@ -1,0 +1,57 @@
+package empresa;
+
+
+public class Funcionario {
+    
+ private String nome;
+    private double salarioHora;
+    private int horasTrabalhadas;
+   
+    // construtor
+    public Funcionario(String n, double sH, int hT){
+        if(!n.isEmpty()) this.nome = n;
+        if(sH > 0) this.salarioHora = sH;
+        if(hT >= 0) this.horasTrabalhadas = hT;
+        
+}
+     // ===== SETTERS =====
+    public void setNome(String n){
+        if(!n.isEmpty()) nome = n;
+    }
+    
+    public void setSalarioHora(double sH){
+        if(sH > 0) salarioHora = sH;
+    }
+    
+    public void setHorasTrabalhadas(int hT){
+        if(hT >= 0) horasTrabalhadas = hT;
+    }
+    
+    // ===== GETTERS =====
+    public String getNome(){
+        return nome;
+    }
+    
+    public double getSalarioHora(){
+        return salarioHora;
+    }
+    
+    public int getHorasTrabalhadas(){
+        return horasTrabalhadas;
+    }
+    
+    // calcular salário
+    public double salarioLiquido(){
+        return salarioHora * horasTrabalhadas;
+    }
+    
+    // print
+    public void print(){
+        System.out.println("Nome: " + nome);
+        System.out.println("Salário Hora: " + salarioHora);
+        System.out.println("Horas Trabalhadas: " + horasTrabalhadas);
+        System.out.println("Salário Líquido: " + salarioLiquido());
+
+        }
+           
+        }
