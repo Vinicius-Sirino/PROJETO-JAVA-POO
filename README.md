@@ -1,20 +1,7 @@
 # PROJETO-JAVA-POO
-Porjetos eitos em JAVA Orientados a objeto
+Porjetos feito em JAVA Orientados a objeto
+Autor: Vinícius da Costa Sirino;
 
-package empresa;
-
-public class Empresa {
-    
-    
-  public static void main(String[] args) {
- 
-  // Criando funcionário
-
-  Funcionario f = new Funcionario("Vinicius", 11, 200);
-     
-  f.print();
-
-   // Mostrando dados
 
       
       
